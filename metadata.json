@@ -1,0 +1,6 @@
+{
+  "name": "Vaishali Foods",
+  "description": "Fresh & Delicious Food - Premium Indian Restaurant in Nagpur",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

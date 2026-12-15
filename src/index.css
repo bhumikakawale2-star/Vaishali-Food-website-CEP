@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --primary: #F47C20;
+    --primary-dark: #D8630C;
+    --secondary: #0B5E3B;
+    --secondary-dark: #07432A;
+    --accent-gold: #D4AF37;
+    --bg-cream: #FFFDF7;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #FFFDF7;
+    color: #1F2937;
+  }
+
+  h1, h2, h3, h4, h5, h6, .font-heading {
+    font-family: 'Outfit', sans-serif;
+  }
+}
+
+/* Custom Utilities & Glassmorphism */
+.glass-card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(244, 124, 32, 0.12);
+}
+
+.glass-card-dark {
+  background: rgba(11, 94, 59, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #F47C20 0%, #D4AF37 50%, #F47C20 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.green-gradient-bg {
+  background: linear-gradient(135deg, #0B5E3B 0%, #07432A 100%);
+}
+
+.orange-gradient-bg {
+  background: linear-gradient(135deg, #F47C20 0%, #E06000 100%);
+}
+
+/* Pulse animation for order badge */
+@keyframes softPulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.05); opacity: 0.92; }
+}
+
+.animate-soft-pulse {
+  animation: softPulse 2.5s infinite ease-in-out;
+}
